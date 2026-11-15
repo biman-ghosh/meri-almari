@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Meri Almari</title>
+    <style>
+        :root {
+            --bg: #FFFFFF;
+            --surface: #F5F5F7;
+            --text-primary: #1D1D1F;
+            --text-secondary: #86868B;
+            --accent: #3B82F6;
+            --border: rgba(0, 0, 0, 0.08);
+        }
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-primary);
+            line-height: 1.65;
+        }
+        .container {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 48px 24px 80px;
+        }
+        .badge {
+            display: inline-block;
+            background: #EFF6FF;
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 0.85rem;
+            padding: 6px 14px;
+            border-radius: 999px;
+            margin-bottom: 16px;
+        }
+        h1 {
+            font-size: 2.25rem;
+            letter-spacing: -0.02em;
+            margin: 0 0 8px;
+        }
+        .updated {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-bottom: 32px;
+        }
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 24px 28px;
+            margin-bottom: 24px;
+        }
+        h2 {
+            font-size: 1.25rem;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+        p, li {
+            color: var(--text-primary);
+            font-size: 1rem;
+        }
+        ul {
+            padding-left: 20px;
+            margin: 8px 0 0;
+        }
+        footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <span class="badge">100% Offline-First &amp; Privacy-Focused</span>
+        <h1>Meri Almari — Privacy Policy</h1>
+        <p class="updated">Effective Date: November 15, 2026</p>
+
+        <div class="card">
+            <h2>1. Overview &amp; Zero-Friction Local Storage</h2>
+            <p>
+                <strong>Meri Almari</strong> is an offline-first virtual wardrobe and outfit pairing application built for Indian households.
+                We do not operate any proprietary cloud servers, and we do not require you to create an account to use the app.
+            </p>
+            <ul>
+                <li>All garment photos you capture or import are compressed on your device into WebP files stored strictly inside your phone's private application directory (<code>filesDir/wardrobe/</code>).</li>
+                <li>All color detection (via AndroidX Palette API) and outfit links are processed 100% on-device with zero network calls.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>2. Permissions We Request</h2>
+            <ul>
+                <li><strong>Camera (<code>android.permission.CAMERA</code>):</strong> Used solely when you tap the Camera button to photograph your sarees, blouses, kurtis, lehengas, or jewelry. Photos are processed locally on your device.</li>
+                <li><strong>Photo Picker &amp; Storage Access Framework:</strong> Used when you select existing garment photos from your gallery or export/import a <code>.almari</code> backup archive. Meri Almari does not request broad background read/write access to your photo library.</li>
+                <li><strong>Internet &amp; Network State:</strong> Used only for optional user-triggered Google Drive backups and non-intrusive Google AdMob placements when your device is online.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>3. Two-Tier User-Triggered Backups</h2>
+            <ul>
+                <li><strong>Tier 1 — Local Phone Backup (<code>.almari</code> ZIP):</strong> When you tap <em>"Save Backup to Phone"</em>, Meri Almari packages your local Room SQLite database and WebP wardrobe images into a single <code>.almari</code> archive at the folder location you choose via Android's Storage Access Framework.</li>
+                <li><strong>Tier 2 — Optional Google Drive Transfer (<code>drive.appdata</code>):</strong> If you choose to sign in with Google via Android Credential Manager and tap <em>"Back Up to Google Drive"</em>, Meri Almari uploads your <code>.almari</code> backup archive to your personal Google Drive's hidden application data folder (<code>https://www.googleapis.com/auth/drive.appdata</code>). Meri Almari cannot view, read, or modify any other files in your Google Drive.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>4. Advertising (Google AdMob)</h2>
+            <p>
+                To keep Meri Almari free, the app displays minimal native and optional rewarded advertisements served by the
+                <strong>Google Mobile Ads SDK (AdMob)</strong> when your device is connected to the internet. AdMob may collect and use
+                device identifiers (such as the Android Advertising ID) and coarse diagnostic data to serve and measure ads in accordance with
+                <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google's Privacy &amp; Terms</a>.
+                You can reset or delete your Advertising ID at any time in your Android device settings under <em>Settings &rarr; Privacy &rarr; Ads</em>.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>5. Data Deletion &amp; User Control</h2>
+            <p>
+                You have complete control over your data at all times:
+            </p>
+            <ul>
+                <li>Deleting any garment or look inside Meri Almari immediately removes its database entry and deletes its corresponding <code>thumb_*.webp</code> and <code>full_*.webp</code> files from your phone.</li>
+                <li>Uninstalling Meri Almari permanently erases all local wardrobe databases and images stored in the app's private storage.</li>
+                <li>If you used Google Drive Transfer, you can disconnect or delete Meri Almari's hidden app data directly from your Google Drive settings (<em>Settings &rarr; Manage Apps &rarr; Meri Almari</em>).</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>6. Contact Us</h2>
+            <p>
+                If you have questions regarding this Privacy Policy or Meri Almari's privacy practices, please contact us at:
+                <a href="mailto:biman.ghosh.mca@gmail.com">biman.ghosh.mca@gmail.com</a>
+            </p>
+        </div>
+
+        <footer>
+            &copy; 2026 Meri Almari. Built for Indian Households with Privacy by Design.
+        </footer>
+    </main>
+</body>
+</html>

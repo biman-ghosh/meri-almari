@@ -1,0 +1,2 @@
+# app-ads.txt for Meri Almari (GitHub Pages deployment)
+google.com, pub-2215607383374856, DIRECT, f08c47fec0942fa0
