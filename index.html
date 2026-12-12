@@ -6,17 +6,23 @@
   <title>Meri Almari — Offline Indian Wardrobe &amp; Closet App</title>
   <meta name="description" content="Organize sarees, blouses, lehengas, jewelry &amp; daily outfits 100% offline. Pair Jodis, unlock Noor's 14 quests &amp; export .almari backups. Free on Android." />
   <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#3B82F6" />
+  <meta name="theme-color" content="#124E4A" />
   <link rel="canonical" href="https://biman-ghosh.github.io/meri-almari/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Meri Almari" />
   <meta property="og:url" content="https://biman-ghosh.github.io/meri-almari/" />
   <meta property="og:title" content="Meri Almari — Offline Indian Wardrobe &amp; Closet App" />
-  <meta property="og:description" content="Organize sarees, blouses, lehengas, jewelry &amp; daily outfits 100% offline. Pair Jodis, unlock Noor's 14 quests &amp; export .almari backups. Free on Android." />
+  <meta property="og:description" content="Every saree, outfit, shelf, and pairing in one private almari. Offline Android wardrobe organizer with Pair Jodi Studio, Noor, and 5 Indian languages." />
+  <meta property="og:image" content="https://biman-ghosh.github.io/meri-almari/assets/app-icon.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Meri Almari — Offline Indian Wardrobe &amp; Closet App" />
-  <meta name="twitter:description" content="100% offline digital wardrobe for Indian &amp; fusion closets. Pair Jodis, export lookbooks, and track outfits with Noor on Android." />
+  <meta name="twitter:description" content="100% offline digital wardrobe for Indian &amp; fusion closets. Pair Jodis, export HD lookbooks, and track outfits with Noor on Android." />
+  <meta name="twitter:image" content="https://biman-ghosh.github.io/meri-almari/assets/app-icon.png" />
   <link rel="icon" type="image/png" href="./assets/app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/styles.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -26,9 +32,10 @@
         "name": "Meri Almari",
         "operatingSystem": "Android",
         "applicationCategory": "LifestyleApplication",
-        "description": "100% offline Android digital wardrobe and Indian closet organizer for sarees, blouses, lehengas, kurtas, dupattas, jewelry, and fusion casuals. Features Pair Jodi Studio, themeable lookbook share cards, Noor style companion with 14 quests, 5 Indian languages, and portable .almari ZIP backups.",
+        "description": "100% offline Android digital wardrobe and Indian closet organizer for sarees, blouses, lehengas, kurtas, dupattas, jewelry, and everyday wear. Features 2-tap smart capture with 29+ Indian shades, Almari Spot shelf tracking, 6-stage laundry tracker, Pair Jodi Studio, Noor style companion with 14 quests, 5 Indian languages, and .almari ZIP & optional Google Drive backup.",
         "url": "https://biman-ghosh.github.io/meri-almari/",
         "downloadUrl": "https://play.google.com/store/apps/details?id=com.merialmari.app",
+        "image": "https://biman-ghosh.github.io/meri-almari/assets/app-icon.png",
         "inLanguage": ["en", "hi", "bn", "ta", "te"],
         "offers": {
           "@type": "Offer",
@@ -44,7 +51,7 @@
             "name": "How does Meri Almari organize Indian and fusion wardrobes?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Meri Almari gives you dedicated categories for Sarees, Blouses, Lehengas, Kurtas, Dupattas, and Jewelry alongside Western and GenZ casuals. Every piece can be tagged by color, category, fabric, occasion, storage location, and wash or care status."
+              "text": "Meri Almari organizes Sarees, Blouses, Lehengas, Kurtas, Dupattas, Jewelry, and everyday Western wear with 29+ Indian shades, regional weaves, Almari Spot shelf tracking, and 6-stage laundry & care states."
             }
           },
           {
@@ -52,7 +59,7 @@
             "name": "Does Meri Almari really work 100% offline without an account?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Meri Almari stores your entire wardrobe and fast local WebP photo catalog directly on your Android device. There are no mandatory cloud accounts, no signups, and no internet connection required to browse, tag, or style outfits."
+              "text": "Yes. Meri Almari stores your compressed WebP garment catalog and Room database strictly on your Android device. No account signup or internet connection is required."
             }
           },
           {
@@ -60,7 +67,7 @@
             "name": "How does Pair Jodi Studio work for sarees and outfits?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Pair Jodi Studio lets you visually mix and match a Saree, Blouse, and Jewelry or accessories together, then export 1-tap Themeable Lookbook Share Cards in Editorial Linen, Festive Silk, or Minimal Gallery styles for WhatsApp and Instagram."
+              "text": "Pair Jodi Studio lets you visually link a Saree, Blouse, Dupatta, and Jewelry together, verify combined readiness, and export 1-tap HD Lookbook Share Cards for WhatsApp and Instagram."
             }
           },
           {
@@ -68,7 +75,7 @@
             "name": "How do I back up or move my wardrobe to a new phone?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can export your entire catalog and WebP photos as a single portable .almari ZIP archive at any time and restore it on another device, or enable optional Google Drive sync whenever you choose."
+              "text": "Export a portable .almari ZIP archive to your phone storage anytime, or use optional private Google Drive appdata backup."
             }
           },
           {
@@ -84,896 +91,20 @@
     ]
   }
   </script>
-  <style>
-    :root {
-      --bg: #FFFFFF;
-      --surface: #FFFFFF;
-      --surface-soft: #F5F5F7;
-      --blue: #3B82F6;
-      --blue-hover: #2563EB;
-      --blue-tint: #EFF6FF;
-      --emerald: #28CD41;
-      --emerald-text: #15803D;
-      --emerald-tint: rgba(40, 205, 65, 0.12);
-      --amber: #F59E0B;
-      --amber-text: #B45309;
-      --amber-tint: rgba(245, 158, 11, 0.12);
-      --ink: #1D1D1F;
-      --ink-secondary: #86868B;
-      --ink-body: #424245;
-      --border: rgba(0, 0, 0, 0.08);
-      --border-strong: rgba(0, 0, 0, 0.14);
-      --radius: 16px;
-      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.03);
-      --shadow-md: 0 16px 36px -14px rgba(29, 29, 31, 0.12), 0 4px 12px -4px rgba(0, 0, 0, 0.05);
-      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html,
-    body {
-      overflow-x: clip;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg);
-      color: var(--ink);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a {
-      color: inherit;
-    }
-
-    a:focus-visible,
-    button:focus-visible {
-      outline: 2px solid var(--blue);
-      outline-offset: 3px;
-    }
-
-    .tabular {
-      font-variant-numeric: tabular-nums;
-    }
-
-    .container {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    /* Sticky Minimal Navbar */
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: rgba(255, 255, 255, 0.90);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .topbar-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      height: 68px;
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      font-weight: 800;
-      font-size: 16.5px;
-      letter-spacing: 0.08em;
-      color: var(--ink);
-    }
-
-    .brand-icon {
-      width: 32px;
-      height: 32px;
-      border-radius: 9px;
-      display: block;
-      flex-shrink: 0;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .nav-right {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-    }
-
-    .nav-link {
-      text-decoration: none;
-      color: var(--ink-secondary);
-      font-size: 14px;
-      font-weight: 600;
-      transition: color 0.15s ease;
-    }
-
-    .nav-cta {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--blue);
-      color: #FFFFFF;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 700;
-      padding: 9px 16px;
-      border-radius: 999px;
-      box-shadow: var(--shadow-sm);
-      transition: background-color 0.15s ease, transform 0.15s ease;
-      white-space: nowrap;
-    }
-
-    @media (hover: hover) and (pointer: fine) {
-      .nav-link:hover { color: var(--blue); }
-      .nav-cta:hover { background: var(--blue-hover); transform: translateY(-1px); }
-      .btn-play:hover { background: var(--blue-hover); transform: translateY(-1px); }
-      .btn-outline:hover { border-color: var(--blue); color: var(--blue); }
-      .feature-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow-md); transform: translateY(-2px); }
-      .qr-frame-link:hover { border-color: var(--blue); box-shadow: var(--shadow-sm); }
-    }
-
-    /* Eyebrow Pill & Label */
-    .eyebrow-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--blue-tint);
-      color: var(--blue-hover);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      padding: 5px 12px;
-      border-radius: 999px;
-      margin-bottom: 16px;
-    }
-
-    .eyebrow {
-      display: inline-block;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--blue);
-      margin-bottom: 12px;
-    }
-
-    /* Hero */
-    .hero {
-      padding: 52px 0 44px;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
-      gap: 40px;
-      align-items: center;
-    }
-
-    .hero-grid > * {
-      min-width: 0;
-    }
-
-    .hero h1 {
-      margin: 0 0 16px;
-      font-size: clamp(32px, 4.3vw, 48px);
-      line-height: 1.11;
-      letter-spacing: -0.03em;
-      color: var(--ink);
-      font-weight: 800;
-    }
-
-    .hero-sub {
-      margin: 0 0 26px;
-      font-size: 17px;
-      line-height: 1.62;
-      color: var(--ink-secondary);
-      max-width: 580px;
-    }
-
-    .cta-group {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .btn-play {
-      display: inline-flex;
-      align-items: center;
-      gap: 11px;
-      background: var(--blue);
-      color: #FFFFFF;
-      text-decoration: none;
-      padding: 13px 22px;
-      border-radius: 14px;
-      font-weight: 700;
-      box-shadow: var(--shadow-md);
-      transition: background-color 0.15s ease, transform 0.15s ease;
-    }
-
-    .btn-play-text {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.15;
-      text-align: left;
-    }
-
-    .btn-play-kicker {
-      font-size: 10px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      opacity: 0.9;
-    }
-
-    .btn-play-title {
-      font-size: 15.5px;
-      font-weight: 800;
-    }
-
-    .btn-outline {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--surface);
-      color: var(--ink);
-      border: 1px solid var(--border-strong);
-      text-decoration: none;
-      padding: 14px 20px;
-      border-radius: 14px;
-      font-size: 14.5px;
-      font-weight: 700;
-      transition: border-color 0.15s ease, color 0.15s ease;
-    }
-
-    .trust-strip {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 14px 24px;
-      border-top: 1px solid var(--border);
-      padding-top: 20px;
-      margin-top: 28px;
-    }
-
-    .trust-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: var(--ink-body);
-      font-size: 13px;
-      font-weight: 500;
-    }
-
-    .trust-item svg {
-      color: var(--blue);
-      flex-shrink: 0;
-    }
-
-    /* Interactive Hero App Preview Card */
-    .preview-shell {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .preview-switcher {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 6px;
-      background: var(--surface-soft);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 4px;
-    }
-
-    .mode-btn {
-      appearance: none;
-      border: 0;
-      background: transparent;
-      color: var(--ink-secondary);
-      border-radius: 999px;
-      padding: 9px 14px;
-      font-size: 13px;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      transition: background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
-    }
-
-    .mode-btn[aria-pressed="true"] {
-      background: var(--blue);
-      color: #FFFFFF;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .preview-card {
-      background: var(--surface-soft);
-      border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 18px;
-      box-shadow: var(--shadow-md);
-    }
-
-    .preview-panel {
-      transition: opacity 0.2s ease, transform 0.2s ease;
-    }
-
-    .preview-panel[hidden] {
-      display: none;
-    }
-
-    .closet-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 14px;
-    }
-
-    .closet-count {
-      font-size: 13.5px;
-      font-weight: 800;
-      color: var(--ink);
-    }
-
-    .color-dots {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .color-dot {
-      width: 12px;
-      height: 12px;
-      border-radius: 50%;
-      border: 1px solid rgba(0, 0, 0, 0.12);
-    }
-
-    .garment-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-
-    .garment-tile {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .garment-swatch {
-      height: 68px;
-      border-radius: 10px;
-      display: flex;
-      align-items: flex-end;
-      justify-content: flex-start;
-      padding: 8px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .garment-swatch--maroon {
-      background: linear-gradient(135deg, #7F1D1D 0%, #991B1B 65%, #D97706 100%);
-    }
-
-    .garment-swatch--cream {
-      background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%);
-    }
-
-    .garment-swatch--blue {
-      background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 70%, #F59E0B 100%);
-    }
-
-    .garment-swatch--gold {
-      background: linear-gradient(135deg, #B45309 0%, #F59E0B 100%);
-    }
-
-    .spot-tag {
-      font-family: var(--mono);
-      font-size: 10.5px;
-      font-weight: 600;
-      background: rgba(255, 255, 255, 0.92);
-      color: var(--ink);
-      padding: 3px 8px;
-      border-radius: 999px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .garment-name {
-      font-size: 13.5px;
-      font-weight: 700;
-      color: var(--ink);
-      line-height: 1.25;
-    }
-
-    .status-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 999px;
-      width: fit-content;
-    }
-
-    .status-pill--ready {
-      background: var(--emerald-tint);
-      color: var(--emerald-text);
-    }
-
-    .status-pill--wash {
-      background: var(--amber-tint);
-      color: var(--amber-text);
-    }
-
-    .status-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      flex-shrink: 0;
-    }
-
-    .status-dot--ready { background: var(--emerald); }
-    .status-dot--wash { background: var(--amber); }
-
-    .snap-pill-cta {
-      width: 100%;
-      border-radius: 999px;
-      padding: 11px 16px;
-      background: var(--blue);
-      color: #FFFFFF;
-      font-size: 13.5px;
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-
-    /* Pair Jodi Preview State */
-    .jodi-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 12px;
-    }
-
-    .jodi-title {
-      font-size: 14px;
-      font-weight: 800;
-      color: var(--ink);
-    }
-
-    .jodi-deck {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      margin-bottom: 14px;
-    }
-
-    .jodi-row {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 10px 12px;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .jodi-chip {
-      width: 36px;
-      height: 36px;
-      border-radius: 9px;
-      flex-shrink: 0;
-    }
-
-    .jodi-info {
-      min-width: 0;
-      flex: 1;
-    }
-
-    .jodi-item-name {
-      font-size: 13.5px;
-      font-weight: 700;
-      color: var(--ink);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .jodi-item-meta {
-      font-family: var(--mono);
-      font-size: 11px;
-      color: var(--ink-secondary);
-    }
-
-    .jodi-actions {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-    }
-
-    .jodi-btn-primary {
-      background: var(--blue);
-      color: #FFFFFF;
-      border-radius: 999px;
-      padding: 10px 12px;
-      font-size: 13px;
-      font-weight: 700;
-      text-align: center;
-    }
-
-    .jodi-btn-secondary {
-      background: var(--surface);
-      color: var(--ink);
-      border: 1px solid var(--border-strong);
-      border-radius: 999px;
-      padding: 10px 12px;
-      font-size: 13px;
-      font-weight: 700;
-      text-align: center;
-    }
-
-    /* Sections */
-    .section {
-      padding: 44px 0;
-    }
-
-    .section-head {
-      max-width: 680px;
-      margin: 0 auto 30px;
-      text-align: center;
-    }
-
-    .section-head h2 {
-      margin: 0 0 10px;
-      font-size: clamp(24px, 3vw, 34px);
-      line-height: 1.18;
-      letter-spacing: -0.02em;
-      color: var(--ink);
-      font-weight: 800;
-    }
-
-    .section-head p {
-      margin: 0;
-      color: var(--ink-secondary);
-      font-size: 15.5px;
-    }
-
-    /* 9-Card Feature Grid */
-    .features-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
-      gap: 16px;
-    }
-
-    .feature-card {
-      background: var(--surface-soft);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px;
-      transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
-      display: flex;
-      flex-direction: column;
-      gap: 9px;
-    }
-
-    .feature-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 11px;
-      background: var(--blue-tint);
-      color: var(--blue);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 4px;
-    }
-
-    .feature-card h3 {
-      margin: 0;
-      font-size: 16.5px;
-      font-weight: 800;
-      color: var(--ink);
-      letter-spacing: -0.01em;
-    }
-
-    .feature-card p {
-      margin: 0;
-      font-size: 14px;
-      color: var(--ink-secondary);
-      line-height: 1.58;
-    }
-
-    .spec-line {
-      margin-top: auto;
-      padding-top: 8px;
-      font-family: var(--mono);
-      font-size: 11.5px;
-      font-weight: 600;
-      color: var(--blue-hover);
-      letter-spacing: 0.01em;
-    }
-
-    /* Spotlight Band */
-    .spotlight-band {
-      background: var(--surface-soft);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 32px;
-    }
-
-    .spotlight-copy {
-      max-width: 720px;
-      margin-bottom: 24px;
-    }
-
-    .spotlight-copy h2 {
-      margin: 0 0 10px;
-      font-size: clamp(22px, 2.8vw, 30px);
-      line-height: 1.2;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      color: var(--ink);
-    }
-
-    .spotlight-copy p {
-      margin: 0;
-      color: var(--ink-secondary);
-      font-size: 15px;
-    }
-
-    .stats-row {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
-    }
-
-    .stat-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px 16px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .stat-num {
-      font-size: 20px;
-      font-weight: 800;
-      color: var(--blue);
-      margin-bottom: 4px;
-      letter-spacing: -0.01em;
-    }
-
-    .stat-label {
-      font-size: 13px;
-      color: var(--ink-secondary);
-      line-height: 1.45;
-    }
-
-    /* Private & Yours Banner + QR Code */
-    .privacy-banner {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 32px;
-      box-shadow: var(--shadow-md);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 28px;
-      flex-wrap: wrap;
-    }
-
-    .privacy-copy {
-      flex: 1 1 460px;
-    }
-
-    .privacy-copy h2 {
-      margin: 0 0 10px;
-      font-size: clamp(22px, 3vw, 30px);
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      color: var(--ink);
-    }
-
-    .privacy-copy p {
-      margin: 0 0 16px;
-      color: var(--ink-secondary);
-      font-size: 15px;
-      max-width: 620px;
-    }
-
-    .privacy-points {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 10px;
-      margin-bottom: 22px;
-    }
-
-    .privacy-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--blue-tint);
-      color: var(--ink);
-      font-size: 12.5px;
-      font-weight: 600;
-      padding: 6px 12px;
-      border-radius: 999px;
-    }
-
-    .privacy-pill svg {
-      color: var(--blue);
-      flex-shrink: 0;
-    }
-
-    .download-qr {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      gap: 10px;
-      flex-shrink: 0;
-      background: var(--surface-soft);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 18px;
-    }
-
-    .qr-frame-link {
-      display: inline-flex;
-      padding: 10px;
-      background: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      box-shadow: var(--shadow-sm);
-      transition: border-color 0.15s ease, box-shadow 0.15s ease;
-    }
-
-    .qr-svg {
-      display: block;
-      width: 148px;
-      height: 148px;
-    }
-
-    .qr-caption {
-      margin: 0;
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--ink-secondary);
-      line-height: 1.4;
-    }
-
-    .qr-caption strong {
-      color: var(--ink);
-      font-weight: 700;
-    }
-
-    /* Footer */
-    footer {
-      margin-top: 32px;
-      padding: 26px 0 42px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 14px;
-      font-size: 13.5px;
-      color: var(--ink-secondary);
-    }
-
-    .footer-brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .footer-links {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 20px;
-    }
-
-    .footer-links a {
-      color: var(--blue);
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    .footer-links a:hover {
-      text-decoration: underline;
-    }
-
-    @media (max-width: 900px) {
-      .hero-grid {
-        grid-template-columns: 1fr;
-      }
-      .stats-row {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .nav-links {
-        display: none;
-      }
-      .hero {
-        padding: 34px 0 28px;
-      }
-    }
-
-    @media (max-width: 520px) {
-      .brand {
-        font-size: 14.5px;
-        letter-spacing: 0.06em;
-      }
-      .nav-cta {
-        padding: 8px 13px;
-        font-size: 13px;
-      }
-      .garment-grid,
-      .stats-row,
-      .jodi-actions {
-        grid-template-columns: 1fr;
-      }
-      .spotlight-band,
-      .privacy-banner {
-        padding: 22px 18px;
-      }
-      .download-qr {
-        width: 100%;
-      }
-    }
-  </style>
 </head>
 <body id="top">
-  <nav class="topbar" aria-label="Primary Navigation">
+  <nav class="topbar" aria-label="Primary">
     <div class="container topbar-inner">
       <a class="brand" href="#top">
-        <img class="brand-icon" src="./assets/app-icon.png" alt="Meri Almari icon" width="32" height="32" />
+        <img class="brand-icon" src="./assets/app-icon.png" alt="Meri Almari Noor icon" width="32" height="32" />
         <span>MERI ALMARI</span>
       </a>
       <div class="nav-right">
         <div class="nav-links">
           <a class="nav-link" href="#features">Features</a>
-          <a class="nav-link" href="#spotlight">Pair Jodi</a>
-          <a class="nav-link" href="#privacy">Privacy</a>
+          <a class="nav-link" href="#guides">Guides</a>
+          <a class="nav-link" href="#rewards">Rewards</a>
+          <a class="nav-link" href="./privacy_policy.html">Privacy Policy</a>
         </div>
         <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.merialmari.app" target="_blank" rel="noopener noreferrer">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -986,13 +117,14 @@
   </nav>
 
   <main>
+    <!-- Hero -->
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="eyebrow-pill">Android Wardrobe Organizer</span>
-          <h1>Every outfit, shelf, and pairing in one private almari.</h1>
+          <span class="eyebrow-pill">100% Offline Android Wardrobe</span>
+          <h1>Every saree, outfit, shelf, and pairing in one private almari.</h1>
           <p class="hero-sub">
-            Meri Almari is a complete offline digital wardrobe for sarees, kurtis, everyday wear, and jewelry. Your closet lives on your phone with zero accounts, zero cloud lock-in, and zero subscriptions.
+            Organize sarees, blouses, kurtas, lehengas, jewelry, and everyday wear completely offline. Track Almari shelf spots, 6-stage garment care, Pair Jodi outfits, and Noor's 14 style quests with zero accounts and zero subscriptions.
           </p>
           <div class="cta-group">
             <a class="btn-play" href="https://play.google.com/store/apps/details?id=com.merialmari.app" target="_blank" rel="noopener noreferrer">
@@ -1008,112 +140,105 @@
           </div>
           <div class="trust-strip">
             <span class="trust-item">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
-              </svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
               Zero accounts required
             </span>
             <span class="trust-item">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-              </svg>
-              Stored locally on your device
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Photos stay on your phone
             </span>
             <span class="trust-item">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="20 6 9 17 4 12"/>
-              </svg>
-              Free without subscriptions
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              5 Indian languages
             </span>
           </div>
         </div>
 
-        <aside class="preview-shell" aria-label="Interactive Meri Almari App Preview">
-          <div class="preview-switcher" role="group" aria-label="Preview mode toggle">
-            <button type="button" class="mode-btn" id="btnClosetMode" aria-pressed="true">Closet Grid</button>
-            <button type="button" class="mode-btn" id="btnJodiMode" aria-pressed="false">Pair Jodi</button>
+        <!-- Interactive 3-Tab Preview Widget -->
+        <aside class="preview-card" aria-label="Interactive Meri Almari App Preview">
+          <div class="preview-tabs" role="tablist" aria-label="App Preview Modes">
+            <button class="preview-tab" id="tabCloset" role="tab" aria-selected="true" aria-controls="panelCloset">Closet Grid</button>
+            <button class="preview-tab" id="tabJodi" role="tab" aria-selected="false" aria-controls="panelJodi">Pair Jodi</button>
+            <button class="preview-tab" id="tabNoor" role="tab" aria-selected="false" aria-controls="panelNoor">Noor Studio</button>
           </div>
 
-          <div class="preview-card">
-            <div class="preview-panel" id="panelCloset">
-              <div class="closet-header">
-                <span class="closet-count tabular">10 Garments &middot; 9 Ready</span>
-                <div class="color-dots" aria-label="Active shade filters">
-                  <span class="color-dot" style="background:#991B1B;"></span>
-                  <span class="color-dot" style="background:#1E3A8A;"></span>
-                  <span class="color-dot" style="background:#D97706;"></span>
-                  <span class="color-dot" style="background:#15803D;"></span>
-                  <span class="color-dot" style="background:#FDE68A;"></span>
-                </div>
+          <div id="panelCloset" class="preview-panel" role="tabpanel" aria-labelledby="tabCloset">
+            <div class="mini-closet-grid">
+              <div class="mini-item">
+                <div class="mini-swatch" style="background: linear-gradient(135deg, #124E4A, #0D3A37);"></div>
+                <strong>Banarasi Emerald</strong>
+                <span>Almari 1 · Shelf B</span>
+                <span class="mini-badge">Ready</span>
               </div>
-
-              <div class="garment-grid">
-                <div class="garment-tile">
-                  <div class="garment-swatch garment-swatch--maroon">
-                    <span class="spot-tag">Middle Shelf</span>
-                  </div>
-                  <div class="garment-name">Kanjivaram Silk Saree</div>
-                  <span class="status-pill status-pill--ready">
-                    <span class="status-dot status-dot--ready"></span>
-                    Ready &#10003;
-                  </span>
-                </div>
-                <div class="garment-tile">
-                  <div class="garment-swatch garment-swatch--cream">
-                    <span class="spot-tag">Top Shelf</span>
-                  </div>
-                  <div class="garment-name">Lucknowi Chikankari Kurti</div>
-                  <span class="status-pill status-pill--wash">
-                    <span class="status-dot status-dot--wash"></span>
-                    Needs Wash
-                  </span>
-                </div>
+              <div class="mini-item">
+                <div class="mini-swatch" style="background: linear-gradient(135deg, #8C5A08, #5C3A04);"></div>
+                <strong>Zari Silk Blouse</strong>
+                <span>Drawer 2 · Gold</span>
+                <span class="mini-badge gold">At Tailor</span>
               </div>
-
-              <div class="snap-pill-cta">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/>
-                </svg>
-                <span>Snap &amp; Tag</span>
+              <div class="mini-item">
+                <div class="mini-swatch" style="background: linear-gradient(135deg, #9F1239, #881337);"></div>
+                <strong>Kanjeevaram Rani</strong>
+                <span>Trunk A · Zari</span>
+                <span class="mini-badge">Ready</span>
+              </div>
+              <div class="mini-item">
+                <div class="mini-swatch" style="background: linear-gradient(135deg, #D97706, #92400E);"></div>
+                <strong>Temple Jhumka</strong>
+                <span>Velvet Box · Gold</span>
+                <span class="mini-badge">Ready</span>
               </div>
             </div>
+          </div>
 
-            <div class="preview-panel" id="panelJodi" hidden>
-              <div class="jodi-header">
-                <span class="jodi-title">Festive Evening Look</span>
-                <span class="status-pill status-pill--ready">
-                  <span class="status-dot status-dot--ready"></span>
-                  Ready to Wear
-                </span>
+          <div id="panelJodi" class="preview-panel" role="tabpanel" aria-labelledby="tabJodi" hidden>
+            <div class="jodi-stack">
+              <div class="jodi-row">
+                <div>
+                  <strong>Puja Ashtami Look</strong>
+                  <span>Tant Saree + Contrast Blouse + Jhumka</span>
+                </div>
+                <span class="mini-badge">100% Ready</span>
               </div>
-
-              <div class="jodi-deck">
-                <div class="jodi-row">
-                  <div class="jodi-chip garment-swatch--blue"></div>
-                  <div class="jodi-info">
-                    <div class="jodi-item-name">Royal Blue Banarasi Saree</div>
-                    <div class="jodi-item-meta">Middle Shelf &middot; Zari Border</div>
-                  </div>
+              <div class="jodi-row">
+                <div>
+                  <strong>Diwali Sangeet Jodi</strong>
+                  <span>Emerald Banarasi + Zari Dupatta + Bangles</span>
                 </div>
-                <div class="jodi-row">
-                  <div class="jodi-chip garment-swatch--gold"></div>
-                  <div class="jodi-info">
-                    <div class="jodi-item-name">Antique Gold Blouse</div>
-                    <div class="jodi-item-meta">Saree Drawer &middot; Tailored</div>
-                  </div>
-                </div>
-                <div class="jodi-row">
-                  <div class="jodi-chip" style="background:linear-gradient(135deg,#FDE68A,#D97706);"></div>
-                  <div class="jodi-info">
-                    <div class="jodi-item-name">2 Linked Jewelry</div>
-                    <div class="jodi-item-meta">Jhumka &amp; Kundan Choker</div>
-                  </div>
-                </div>
+                <span class="mini-badge gold">HD Card Ready</span>
               </div>
+              <div class="jodi-row">
+                <div>
+                  <strong>Monday Office Kurta</strong>
+                  <span>Chanderi Kurta + Linen Trouser + Studs</span>
+                </div>
+                <span class="mini-badge">WhatsApp Share</span>
+              </div>
+            </div>
+          </div>
 
-              <div class="jodi-actions">
-                <div class="jodi-btn-primary">Save Look</div>
-                <div class="jodi-btn-secondary">Share Card</div>
+          <div id="panelNoor" class="preview-panel" role="tabpanel" aria-labelledby="tabNoor" hidden>
+            <div class="noor-box">
+              <div class="noor-box-head">
+                <strong>Noor's Style Studio</strong>
+                <span class="noor-score">88% Ready</span>
+              </div>
+              <p style="margin: 0; font-size: 13px; color: var(--ink-secondary);">
+                14 interactive styling quests &amp; shareable Wardrobe Summary PNG cards.
+              </p>
+              <div class="quest-mini-list">
+                <div class="quest-mini-item">
+                  <span>Silk Connoisseur</span>
+                  <strong style="color: var(--emerald);">Unlocked</strong>
+                </div>
+                <div class="quest-mini-item">
+                  <span>Jodi Stylist</span>
+                  <strong style="color: var(--gold);">3 / 5 Paired</strong>
+                </div>
+                <div class="quest-mini-item">
+                  <span>Laundry Boss</span>
+                  <strong style="color: var(--emerald);">Zero Overdue</strong>
+                </div>
               </div>
             </div>
           </div>
@@ -1121,174 +246,187 @@
       </div>
     </section>
 
-    <section class="section" id="features">
+    <!-- 3x3 Feature Grid -->
+    <section id="features" class="section">
       <div class="container">
         <div class="section-head">
-          <h2>Built for every outfit in your cupboard</h2>
-          <p>Nine dedicated tools covering visual closet organization, instant shelf tracking, outfit pairing, and duplicate-free shopping.</p>
+          <span class="eyebrow">Built for Indian &amp; Fusion Closets</span>
+          <h2>Nine thoughtful tools inside one fast offline app.</h2>
+          <p>Designed around real Indian cupboards, trunks, weaves, and multi-piece outfits—without cloud bloat.</p>
         </div>
-
-        <div class="features-grid">
+        <div class="feature-grid">
           <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>
-              </svg>
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
             </div>
             <h3>Smart Visual Closet</h3>
-            <p>Browse sarees, kurtis, blouses, men's wear, daily wear, and jewelry in a buttery-smooth gallery with instant search.</p>
-            <span class="spec-line tabular">300px WebP &middot; 60fps scroll</span>
+            <p>Dedicated sections for Sarees, Blouses, Lehengas, Kurtas, Dupattas, Jewelry, and Western casuals.</p>
           </article>
-
           <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/>
-              </svg>
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="13.5" cy="6.5" r="2.5"/><path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"/></svg>
             </div>
             <h3>2-Tap Smart Capture</h3>
-            <p>Snap clothes with an alignment guide and let on-device color detection pre-fill shades and categories&mdash;zero typing required.</p>
-            <span class="spec-line tabular">On-device Palette API &middot; &lt;150ms</span>
+            <p>Snap or pick photos into fast WebP storage with automatic on-device palette detection across 29+ Indian shades.</p>
           </article>
-
           <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
-              </svg>
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
             </div>
-            <h3>Almari Spot Shelf Tracking</h3>
-            <p>Tag exactly where every garment is stored (Top Shelf, Guest Cupboard, Suitcase) and reuse custom spots in 1 tap.</p>
-            <span class="spec-line">Custom shelves &middot; 1-tap reuse</span>
+            <h3>Almari Spot Tracking</h3>
+            <p>Pinpoint which cupboard, top shelf, trunk, or suitcase holds every saree or heirloom piece before unpacking.</p>
           </article>
-
           <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>
-              </svg>
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg>
             </div>
-            <h3>6-Stage Laundry &amp; Care Tracker</h3>
-            <p>Know at a glance what is Ready, Needs Wash, Washing, Drying, at Dry Clean, or at Iron/Tailor.</p>
-            <span class="spec-line">Ready &middot; Wash &middot; Dry Clean &middot; Iron</span>
+            <h3>6-Stage Laundry Tracker</h3>
+            <p>Track Ready, Needs Wash, Washing, Drying, At Dry Cleaner, and Iron / Tailor states at a glance.</p>
           </article>
-
           <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>
-              </svg>
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg>
             </div>
             <h3>Pair Jodi Outfit Studio</h3>
-            <p>Mix and match uppers, lowers, dupattas, and linked jewelry into custom-named looks and share WhatsApp lookbook cards.</p>
-            <span class="spec-line">Multi-item looks &middot; WhatsApp card</span>
+            <p>Link Sarees, Blouses, Dupattas, and Jewelry visually, check readiness, and export HD Lookbook Share Cards.</p>
           </article>
-
           <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
-              </svg>
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
             </div>
             <h3>Out-Shopping Duplicate Check</h3>
-            <p>Standing inside a store? Filter your closet by color swatch or category in seconds so you never buy duplicates again.</p>
-            <span class="spec-line">Color dots &middot; 5-group taxonomy</span>
+            <p>Browse your exact saree colors and borders offline inside boutiques so you never buy a duplicate shade.</p>
           </article>
-
           <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>
-              </svg>
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
             </div>
-            <h3>Almari Insights &amp; Breakdown</h3>
-            <p>Visualize wardrobe readiness percentage, category counts, and dominant color distributions across your closet.</p>
-            <span class="spec-line">Readiness % &middot; Color stats</span>
+            <h3>Noor's Style Studio</h3>
+            <p>Unlock 14 interactive styling quests, track wardrobe readiness, and share Wardrobe Summary PNG cards.</p>
           </article>
-
           <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
-              </svg>
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
             </div>
             <h3>5 Indian Languages</h3>
-            <p>Switch seamlessly between English, Bengali (&#2476;&#2494;&#2434;&#2482;&#2494;), Hindi (&#2361;&#2367;&#2344;&#2381;&#2342;&#2368;), Tamil (&#2980;&#2990;&#3007;&#2996;&#3021;), and Telugu (&#3108;&#3142;&#3122;&#3137;&#3095;&#3137;) anytime.</p>
-            <span class="spec-line">EN &middot; &#2476;&#2494;&#2434;&#2482;&#2494; &middot; &#2361;&#2367;&#2344;&#2381;&#2342;&#2368; &middot; &#2980;&#2990;&#3007;&#2996;&#3021; &middot; &#3108;&#3142;&#3122;&#3137;&#3095;&#3137;</span>
+            <p>Switch natively between English, বাংলা, हिन्दी, தமிழ், and తెలుగు in one tap for the whole family.</p>
           </article>
-
           <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
-              </svg>
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             </div>
-            <h3>Local .almari &amp; Drive Backup</h3>
-            <p>Export portable .almari ZIP archives locally, or optionally back up to your own private Google Drive app folder.</p>
-            <span class="spec-line">Local ZIP &middot; Private drive.appdata</span>
+            <h3>.almari &amp; Drive Backup</h3>
+            <p>Export portable .almari ZIP archives locally or sync to your private Google Drive appdata folder anytime.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section" id="spotlight">
-      <div class="container">
-        <div class="spotlight-band">
-          <div class="spotlight-copy">
-            <span class="eyebrow">Smart Wardrobe Utility</span>
-            <h2>Purpose-built for real Indian households</h2>
-            <p>
-              Whether you are checking if you already own a shade of maroon while standing in a boutique or planning a wedding outfit from your cupboard, Meri Almari works instantly&mdash;even with zero mobile signal.
-            </p>
+    <!-- Double-Sided Referral & Rewards Band -->
+    <section id="rewards" class="rewards-band">
+      <div class="container rewards-grid">
+        <div>
+          <span class="eyebrow">Optional Referral &amp; Rewards Program</span>
+          <h2>Invite friends, unlock ad-free weeks &amp; HD lookbook credits.</h2>
+          <p>
+            Share your anonymous referral code with friends who love organizing their closets. Both you and your invited friend get rewarded—while your wardrobe photos remain 100% offline.
+          </p>
+          <a class="btn-outline" href="./privacy_policy.html#rewards-section">Read Referral Privacy Details</a>
+        </div>
+        <div class="rewards-cards">
+          <div class="reward-pill-card">
+            <strong>For You: 1 Week Ad-Free (Stackable)</strong>
+            <span>Invite 5 friends to earn 1 Week Ad-Free—stackable every 5 referrals—plus unlock Referral Ambassador Badges.</span>
           </div>
-          <div class="stats-row">
-            <div class="stat-card">
-              <div class="stat-num tabular">24+ Shades</div>
-              <div class="stat-label">Auto-detected Indian colors &amp; zari borders</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-num tabular">6 Care States</div>
-              <div class="stat-label">From Ready to Wear to Dry Clean &amp; Tailor</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-num tabular">5 Languages</div>
-              <div class="stat-label">English, Bengali, Hindi, Tamil &amp; Telugu</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-num tabular">100% Offline</div>
-              <div class="stat-label">Instant browsing with zero network lag</div>
-            </div>
+          <div class="reward-pill-card">
+            <strong>For Your Friend: 5 Free HD Lookbook Credits</strong>
+            <span>Every invited friend instantly receives 5 Free HD Lookbook Credits to export crisp Pair Jodi share cards.</span>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="privacy">
+    <!-- 4-Stat Spotlight Strip -->
+    <section class="stats-strip" aria-label="Key Wardrobe Capabilities">
+      <div class="container stats-row tabular">
+        <div>
+          <div class="stat-val">29+</div>
+          <div class="stat-label">Indian Shades Detected</div>
+        </div>
+        <div>
+          <div class="stat-val">6</div>
+          <div class="stat-label">Garment Care States</div>
+        </div>
+        <div>
+          <div class="stat-val">5</div>
+          <div class="stat-label">Indian Languages</div>
+        </div>
+        <div>
+          <div class="stat-val">100%</div>
+          <div class="stat-label">Offline &amp; Account-Free</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Guides Strip -->
+    <section id="guides" class="section">
       <div class="container">
-        <div class="privacy-banner">
-          <div class="privacy-copy">
+        <div class="section-head">
+          <span class="eyebrow">Wardrobe Guides</span>
+          <h2>Explore how Meri Almari fits your closet.</h2>
+          <p>Deep dives into saree cataloging, Pair Jodi planning, offline privacy, garment care, and regional languages.</p>
+        </div>
+        <div class="guides-grid">
+          <a class="guide-card" href="./saree-wardrobe-organizer.html">
+            <strong>Saree Wardrobe Organizer</strong>
+            <span>Catalog Banarasi, Kanjeevaram, Tant, Jamdani &amp; Paithani weaves with matching blouses and shelf spots.</span>
+            <span class="guide-link-label">Read guide &rarr;</span>
+          </a>
+          <a class="guide-card" href="./indian-outfit-planner.html">
+            <strong>Indian Outfit &amp; Jodi Planner</strong>
+            <span>Plan Diwali, Durga Puja, wedding &amp; office looks with jewelry linking and HD WhatsApp lookbooks.</span>
+            <span class="guide-link-label">Read guide &rarr;</span>
+          </a>
+          <a class="guide-card" href="./offline-wardrobe-app.html">
+            <strong>100% Offline Wardrobe App</strong>
+            <span>Zero login, fast WebP storage on 3 GB RAM phones, portable .almari ZIPs &amp; private Drive sync.</span>
+            <span class="guide-link-label">Read guide &rarr;</span>
+          </a>
+          <a class="guide-card" href="./laundry-wardrobe-tracker.html">
+            <strong>6-Stage Laundry &amp; Spot Tracker</strong>
+            <span>Track Ready, Needs Wash, Drying, Dry Cleaner, and Tailor status across cupboards and trunks.</span>
+            <span class="guide-link-label">Read guide &rarr;</span>
+          </a>
+          <a class="guide-card" href="./indian-languages-wardrobe-app.html">
+            <strong>5 Indian Languages Wardrobe App</strong>
+            <span>Native English, हिन्दी, বাংলা, தமிழ், and తెలుగు interface for every generation at home.</span>
+            <span class="guide-link-label">Read guide &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Private & Yours + QR Band -->
+    <section id="privacy" class="privacy-band">
+      <div class="container">
+        <div class="privacy-card">
+          <div>
             <span class="eyebrow">Private &amp; Yours</span>
-            <h2>Your wardrobe data stays in your hands</h2>
+            <h2>Your closet stays on your phone—not on a stranger's cloud.</h2>
             <p>
-              No account creation, no developer servers, and no subscription paywalls. Meri Almari works offline at home and inside stores, with local backup archives and optional private Google Drive backup controlled entirely by you. Supported by non-intrusive ads so every feature stays free.
+              No account creation, no developer servers, and no subscription paywalls. Works offline at home and inside boutiques, with portable .almari ZIP backups and optional private Google Drive appdata sync.
             </p>
             <div class="privacy-points">
               <span class="privacy-pill">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="20 6 9 17 4 12"/>
-                </svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
                 Local .almari backup files
               </span>
               <span class="privacy-pill">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="20 6 9 17 4 12"/>
-                </svg>
-                Optional Google Drive app folder
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Optional Google Drive appdata
               </span>
               <span class="privacy-pill">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="20 6 9 17 4 12"/>
-                </svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
                 Photos stay on your phone
               </span>
             </div>
@@ -1298,7 +436,7 @@
                   <path d="M3.61 1.814L13.793 12 3.61 22.186a1.76 1.76 0 0 1-.41-1.136V2.95c0-.43.153-.83.41-1.136zm11.24 11.243l2.633 2.633-11.09 6.322 8.457-8.955zm3.695-1.057c.94.536.94 1.464 0 2l-1.918 1.093-2.942-2.943 2.942-2.942 1.918 1.092zm-12.152-9.012l11.09 6.322-2.633 2.633-8.457-8.955z"/>
                 </svg>
                 <span class="btn-play-text">
-                  <span class="btn-play-kicker">Download on</span>
+                  <span class="btn-play-kicker">Get it on</span>
                   <span class="btn-play-title">Google Play</span>
                 </span>
               </a>
@@ -1307,7 +445,7 @@
           </div>
           <div class="download-qr">
             <a class="qr-frame-link" href="https://play.google.com/store/apps/details?id=com.merialmari.app" target="_blank" rel="noopener noreferrer" aria-label="Scan QR code to install Meri Almari on Google Play">
-              <svg class="qr-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 45" shape-rendering="crispEdges" role="img" aria-label="QR code to install Meri Almari on Google Play"><rect width="45" height="45" fill="#FFFFFF"/><path d="M4,4h1v1h-1zM5,4h1v1h-1zM6,4h1v1h-1zM7,4h1v1h-1zM8,4h1v1h-1zM9,4h1v1h-1zM10,4h1v1h-1zM13,4h1v1h-1zM14,4h1v1h-1zM16,4h1v1h-1zM17,4h1v1h-1zM18,4h1v1h-1zM19,4h1v1h-1zM24,4h1v1h-1zM26,4h1v1h-1zM29,4h1v1h-1zM31,4h1v1h-1zM34,4h1v1h-1zM35,4h1v1h-1zM36,4h1v1h-1zM37,4h1v1h-1zM38,4h1v1h-1zM39,4h1v1h-1zM40,4h1v1h-1zM4,5h1v1h-1zM10,5h1v1h-1zM12,5h1v1h-1zM14,5h1v1h-1zM15,5h1v1h-1zM16,5h1v1h-1zM17,5h1v1h-1zM18,5h1v1h-1zM19,5h1v1h-1zM20,5h1v1h-1zM23,5h1v1h-1zM24,5h1v1h-1zM30,5h1v1h-1zM31,5h1v1h-1zM32,5h1v1h-1zM34,5h1v1h-1zM40,5h1v1h-1zM4,6h1v1h-1zM6,6h1v1h-1zM7,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM13,6h1v1h-1zM17,6h1v1h-1zM20,6h1v1h-1zM24,6h1v1h-1zM27,6h1v1h-1zM32,6h1v1h-1zM34,6h1v1h-1zM36,6h1v1h-1zM37,6h1v1h-1zM38,6h1v1h-1zM40,6h1v1h-1zM4,7h1v1h-1zM6,7h1v1h-1zM7,7h1v1h-1zM8,7h1v1h-1zM10,7h1v1h-1zM14,7h1v1h-1zM15,7h1v1h-1zM17,7h1v1h-1zM18,7h1v1h-1zM23,7h1v1h-1zM24,7h1v1h-1zM26,7h1v1h-1zM28,7h1v1h-1zM30,7h1v1h-1zM31,7h1v1h-1zM34,7h1v1h-1zM36,7h1v1h-1zM37,7h1v1h-1zM38,7h1v1h-1zM40,7h1v1h-1zM4,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM8,8h1v1h-1zM10,8h1v1h-1zM12,8h1v1h-1zM13,8h1v1h-1zM14,8h1v1h-1zM16,8h1v1h-1zM17,8h1v1h-1zM21,8h1v1h-1zM22,8h1v1h-1zM23,8h1v1h-1zM27,8h1v1h-1zM30,8h1v1h-1zM31,8h1v1h-1zM34,8h1v1h-1zM36,8h1v1h-1zM37,8h1v1h-1zM38,8h1v1h-1zM40,8h1v1h-1zM4,9h1v1h-1zM10,9h1v1h-1zM16,9h1v1h-1zM17,9h1v1h-1zM22,9h1v1h-1zM23,9h1v1h-1zM25,9h1v1h-1zM27,9h1v1h-1zM28,9h1v1h-1zM31,9h1v1h-1zM32,9h1v1h-1zM34,9h1v1h-1zM40,9h1v1h-1zM4,10h1v1h-1zM5,10h1v1h-1zM6,10h1v1h-1zM7,10h1v1h-1zM8,10h1v1h-1zM9,10h1v1h-1zM10,10h1v1h-1zM12,10h1v1h-1zM14,10h1v1h-1zM16,10h1v1h-1zM18,10h1v1h-1zM20,10h1v1h-1zM22,10h1v1h-1zM24,10h1v1h-1zM26,10h1v1h-1zM28,10h1v1h-1zM30,10h1v1h-1zM32,10h1v1h-1zM34,10h1v1h-1zM35,10h1v1h-1zM36,10h1v1h-1zM37,10h1v1h-1zM38,10h1v1h-1zM39,10h1v1h-1zM40,10h1v1h-1zM14,11h1v1h-1zM15,11h1v1h-1zM16,11h1v1h-1zM17,11h1v1h-1zM19,11h1v1h-1zM20,11h1v1h-1zM23,11h1v1h-1zM25,11h1v1h-1zM26,11h1v1h-1zM28,11h1v1h-1zM29,11h1v1h-1zM32,11h1v1h-1zM4,12h1v1h-1zM6,12h1v1h-1zM8,12h1v1h-1zM10,12h1v1h-1zM14,12h1v1h-1zM15,12h1v1h-1zM17,12h1v1h-1zM24,12h1v1h-1zM26,12h1v1h-1zM27,12h1v1h-1zM29,12h1v1h-1zM31,12h1v1h-1zM32,12h1v1h-1zM36,12h1v1h-1zM39,12h1v1h-1zM7,13h1v1h-1zM8,13h1v1h-1zM14,13h1v1h-1zM19,13h1v1h-1zM23,13h1v1h-1zM24,13h1v1h-1zM25,13h1v1h-1zM26,13h1v1h-1zM27,13h1v1h-1zM29,13h1v1h-1zM32,13h1v1h-1zM33,13h1v1h-1zM34,13h1v1h-1zM40,13h1v1h-1zM5,14h1v1h-1zM6,14h1v1h-1zM7,14h1v1h-1zM9,14h1v1h-1zM10,14h1v1h-1zM11,14h1v1h-1zM12,14h1v1h-1zM13,14h1v1h-1zM14,14h1v1h-1zM15,14h1v1h-1zM16,14h1v1h-1zM17,14h1v1h-1zM21,14h1v1h-1zM23,14h1v1h-1zM24,14h1v1h-1zM29,14h1v1h-1zM34,14h1v1h-1zM35,14h1v1h-1zM36,14h1v1h-1zM38,14h1v1h-1zM39,14h1v1h-1zM40,14h1v1h-1zM4,15h1v1h-1zM5,15h1v1h-1zM6,15h1v1h-1zM8,15h1v1h-1zM11,15h1v1h-1zM14,15h1v1h-1zM15,15h1v1h-1zM16,15h1v1h-1zM17,15h1v1h-1zM19,15h1v1h-1zM21,15h1v1h-1zM22,15h1v1h-1zM24,15h1v1h-1zM25,15h1v1h-1zM27,15h1v1h-1zM29,15h1v1h-1zM30,15h1v1h-1zM31,15h1v1h-1zM32,15h1v1h-1zM33,15h1v1h-1zM36,15h1v1h-1zM37,15h1v1h-1zM39,15h1v1h-1zM5,16h1v1h-1zM8,16h1v1h-1zM10,16h1v1h-1zM12,16h1v1h-1zM13,16h1v1h-1zM14,16h1v1h-1zM21,16h1v1h-1zM23,16h1v1h-1zM25,16h1v1h-1zM28,16h1v1h-1zM29,16h1v1h-1zM31,16h1v1h-1zM32,16h1v1h-1zM33,16h1v1h-1zM34,16h1v1h-1zM35,16h1v1h-1zM37,16h1v1h-1zM39,16h1v1h-1zM40,16h1v1h-1zM6,17h1v1h-1zM7,17h1v1h-1zM8,17h1v1h-1zM11,17h1v1h-1zM14,17h1v1h-1zM16,17h1v1h-1zM17,17h1v1h-1zM20,17h1v1h-1zM21,17h1v1h-1zM24,17h1v1h-1zM32,17h1v1h-1zM33,17h1v1h-1zM34,17h1v1h-1zM39,17h1v1h-1zM40,17h1v1h-1zM4,18h1v1h-1zM7,18h1v1h-1zM10,18h1v1h-1zM13,18h1v1h-1zM15,18h1v1h-1zM16,18h1v1h-1zM18,18h1v1h-1zM20,18h1v1h-1zM22,18h1v1h-1zM24,18h1v1h-1zM25,18h1v1h-1zM30,18h1v1h-1zM33,18h1v1h-1zM34,18h1v1h-1zM35,18h1v1h-1zM38,18h1v1h-1zM39,18h1v1h-1zM40,18h1v1h-1zM6,19h1v1h-1zM8,19h1v1h-1zM9,19h1v1h-1zM12,19h1v1h-1zM16,19h1v1h-1zM18,19h1v1h-1zM19,19h1v1h-1zM20,19h1v1h-1zM21,19h1v1h-1zM22,19h1v1h-1zM23,19h1v1h-1zM27,19h1v1h-1zM28,19h1v1h-1zM29,19h1v1h-1zM30,19h1v1h-1zM32,19h1v1h-1zM36,19h1v1h-1zM5,20h1v1h-1zM6,20h1v1h-1zM8,20h1v1h-1zM9,20h1v1h-1zM10,20h1v1h-1zM11,20h1v1h-1zM13,20h1v1h-1zM16,20h1v1h-1zM17,20h1v1h-1zM19,20h1v1h-1zM20,20h1v1h-1zM22,20h1v1h-1zM27,20h1v1h-1zM28,20h1v1h-1zM29,20h1v1h-1zM30,20h1v1h-1zM32,20h1v1h-1zM33,20h1v1h-1zM34,20h1v1h-1zM37,20h1v1h-1zM5,21h1v1h-1zM6,21h1v1h-1zM8,21h1v1h-1zM13,21h1v1h-1zM14,21h1v1h-1zM19,21h1v1h-1zM20,21h1v1h-1zM21,21h1v1h-1zM22,21h1v1h-1zM23,21h1v1h-1zM27,21h1v1h-1zM28,21h1v1h-1zM32,21h1v1h-1zM34,21h1v1h-1zM38,21h1v1h-1zM40,21h1v1h-1zM5,22h1v1h-1zM7,22h1v1h-1zM8,22h1v1h-1zM10,22h1v1h-1zM15,22h1v1h-1zM17,22h1v1h-1zM18,22h1v1h-1zM19,22h1v1h-1zM20,22h1v1h-1zM25,22h1v1h-1zM27,22h1v1h-1zM28,22h1v1h-1zM32,22h1v1h-1zM33,22h1v1h-1zM37,22h1v1h-1zM38,22h1v1h-1zM39,22h1v1h-1zM40,22h1v1h-1zM4,23h1v1h-1zM5,23h1v1h-1zM8,23h1v1h-1zM12,23h1v1h-1zM13,23h1v1h-1zM14,23h1v1h-1zM16,23h1v1h-1zM17,23h1v1h-1zM18,23h1v1h-1zM20,23h1v1h-1zM21,23h1v1h-1zM23,23h1v1h-1zM25,23h1v1h-1zM26,23h1v1h-1zM28,23h1v1h-1zM29,23h1v1h-1zM31,23h1v1h-1zM32,23h1v1h-1zM33,23h1v1h-1zM36,23h1v1h-1zM39,23h1v1h-1zM4,24h1v1h-1zM7,24h1v1h-1zM8,24h1v1h-1zM9,24h1v1h-1zM10,24h1v1h-1zM12,24h1v1h-1zM13,24h1v1h-1zM14,24h1v1h-1zM15,24h1v1h-1zM16,24h1v1h-1zM18,24h1v1h-1zM19,24h1v1h-1zM20,24h1v1h-1zM21,24h1v1h-1zM25,24h1v1h-1zM27,24h1v1h-1zM28,24h1v1h-1zM29,24h1v1h-1zM31,24h1v1h-1zM32,24h1v1h-1zM33,24h1v1h-1zM34,24h1v1h-1zM4,25h1v1h-1zM5,25h1v1h-1zM9,25h1v1h-1zM12,25h1v1h-1zM13,25h1v1h-1zM14,25h1v1h-1zM15,25h1v1h-1zM16,25h1v1h-1zM20,25h1v1h-1zM24,25h1v1h-1zM25,25h1v1h-1zM26,25h1v1h-1zM28,25h1v1h-1zM32,25h1v1h-1zM33,25h1v1h-1zM34,25h1v1h-1zM35,25h1v1h-1zM37,25h1v1h-1zM39,25h1v1h-1zM40,25h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM8,26h1v1h-1zM9,26h1v1h-1zM10,26h1v1h-1zM12,26h1v1h-1zM15,26h1v1h-1zM16,26h1v1h-1zM18,26h1v1h-1zM21,26h1v1h-1zM26,26h1v1h-1zM29,26h1v1h-1zM32,26h1v1h-1zM34,26h1v1h-1zM35,26h1v1h-1zM38,26h1v1h-1zM39,26h1v1h-1zM40,26h1v1h-1zM4,27h1v1h-1zM5,27h1v1h-1zM8,27h1v1h-1zM11,27h1v1h-1zM12,27h1v1h-1zM13,27h1v1h-1zM14,27h1v1h-1zM15,27h1v1h-1zM17,27h1v1h-1zM18,27h1v1h-1zM19,27h1v1h-1zM23,27h1v1h-1zM25,27h1v1h-1zM26,27h1v1h-1zM28,27h1v1h-1zM29,27h1v1h-1zM32,27h1v1h-1zM33,27h1v1h-1zM34,27h1v1h-1zM36,27h1v1h-1zM40,27h1v1h-1zM5,28h1v1h-1zM7,28h1v1h-1zM9,28h1v1h-1zM10,28h1v1h-1zM11,28h1v1h-1zM14,28h1v1h-1zM15,28h1v1h-1zM16,28h1v1h-1zM17,28h1v1h-1zM19,28h1v1h-1zM24,28h1v1h-1zM26,28h1v1h-1zM27,28h1v1h-1zM28,28h1v1h-1zM29,28h1v1h-1zM31,28h1v1h-1zM32,28h1v1h-1zM33,28h1v1h-1zM34,28h1v1h-1zM37,28h1v1h-1zM39,28h1v1h-1zM6,29h1v1h-1zM9,29h1v1h-1zM13,29h1v1h-1zM15,29h1v1h-1zM16,29h1v1h-1zM18,29h1v1h-1zM19,29h1v1h-1zM21,29h1v1h-1zM23,29h1v1h-1zM24,29h1v1h-1zM25,29h1v1h-1zM26,29h1v1h-1zM27,29h1v1h-1zM29,29h1v1h-1zM32,29h1v1h-1zM33,29h1v1h-1zM34,29h1v1h-1zM35,29h1v1h-1zM37,29h1v1h-1zM39,29h1v1h-1zM40,29h1v1h-1zM4,30h1v1h-1zM6,30h1v1h-1zM7,30h1v1h-1zM9,30h1v1h-1zM10,30h1v1h-1zM11,30h1v1h-1zM12,30h1v1h-1zM13,30h1v1h-1zM14,30h1v1h-1zM15,30h1v1h-1zM16,30h1v1h-1zM17,30h1v1h-1zM18,30h1v1h-1zM23,30h1v1h-1zM24,30h1v1h-1zM25,30h1v1h-1zM26,30h1v1h-1zM28,30h1v1h-1zM34,30h1v1h-1zM35,30h1v1h-1zM36,30h1v1h-1zM37,30h1v1h-1zM39,30h1v1h-1zM40,30h1v1h-1zM5,31h1v1h-1zM7,31h1v1h-1zM9,31h1v1h-1zM11,31h1v1h-1zM17,31h1v1h-1zM19,31h1v1h-1zM21,31h1v1h-1zM22,31h1v1h-1zM24,31h1v1h-1zM25,31h1v1h-1zM27,31h1v1h-1zM29,31h1v1h-1zM30,31h1v1h-1zM31,31h1v1h-1zM36,31h1v1h-1zM39,31h1v1h-1zM4,32h1v1h-1zM6,32h1v1h-1zM7,32h1v1h-1zM9,32h1v1h-1zM10,32h1v1h-1zM12,32h1v1h-1zM13,32h1v1h-1zM14,32h1v1h-1zM15,32h1v1h-1zM16,32h1v1h-1zM20,32h1v1h-1zM21,32h1v1h-1zM23,32h1v1h-1zM24,32h1v1h-1zM25,32h1v1h-1zM28,32h1v1h-1zM29,32h1v1h-1zM30,32h1v1h-1zM32,32h1v1h-1zM33,32h1v1h-1zM34,32h1v1h-1zM35,32h1v1h-1zM36,32h1v1h-1zM40,32h1v1h-1zM12,33h1v1h-1zM13,33h1v1h-1zM16,33h1v1h-1zM18,33h1v1h-1zM20,33h1v1h-1zM21,33h1v1h-1zM22,33h1v1h-1zM24,33h1v1h-1zM28,33h1v1h-1zM29,33h1v1h-1zM31,33h1v1h-1zM32,33h1v1h-1zM36,33h1v1h-1zM37,33h1v1h-1zM40,33h1v1h-1zM4,34h1v1h-1zM5,34h1v1h-1zM6,34h1v1h-1zM7,34h1v1h-1zM8,34h1v1h-1zM9,34h1v1h-1zM10,34h1v1h-1zM15,34h1v1h-1zM18,34h1v1h-1zM22,34h1v1h-1zM25,34h1v1h-1zM30,34h1v1h-1zM31,34h1v1h-1zM32,34h1v1h-1zM34,34h1v1h-1zM36,34h1v1h-1zM37,34h1v1h-1zM40,34h1v1h-1zM4,35h1v1h-1zM10,35h1v1h-1zM13,35h1v1h-1zM14,35h1v1h-1zM15,35h1v1h-1zM17,35h1v1h-1zM19,35h1v1h-1zM21,35h1v1h-1zM22,35h1v1h-1zM24,35h1v1h-1zM29,35h1v1h-1zM30,35h1v1h-1zM31,35h1v1h-1zM32,35h1v1h-1zM36,35h1v1h-1zM37,35h1v1h-1zM40,35h1v1h-1zM4,36h1v1h-1zM6,36h1v1h-1zM7,36h1v1h-1zM8,36h1v1h-1zM10,36h1v1h-1zM12,36h1v1h-1zM13,36h1v1h-1zM14,36h1v1h-1zM20,36h1v1h-1zM22,36h1v1h-1zM23,36h1v1h-1zM29,36h1v1h-1zM32,36h1v1h-1zM33,36h1v1h-1zM34,36h1v1h-1zM35,36h1v1h-1zM36,36h1v1h-1zM37,36h1v1h-1zM40,36h1v1h-1zM4,37h1v1h-1zM6,37h1v1h-1zM7,37h1v1h-1zM8,37h1v1h-1zM10,37h1v1h-1zM14,37h1v1h-1zM15,37h1v1h-1zM16,37h1v1h-1zM18,37h1v1h-1zM19,37h1v1h-1zM20,37h1v1h-1zM21,37h1v1h-1zM22,37h1v1h-1zM23,37h1v1h-1zM25,37h1v1h-1zM28,37h1v1h-1zM30,37h1v1h-1zM35,37h1v1h-1zM36,37h1v1h-1zM38,37h1v1h-1zM39,37h1v1h-1zM4,38h1v1h-1zM6,38h1v1h-1zM7,38h1v1h-1zM8,38h1v1h-1zM10,38h1v1h-1zM12,38h1v1h-1zM14,38h1v1h-1zM19,38h1v1h-1zM20,38h1v1h-1zM28,38h1v1h-1zM29,38h1v1h-1zM33,38h1v1h-1zM36,38h1v1h-1zM37,38h1v1h-1zM39,38h1v1h-1zM40,38h1v1h-1zM4,39h1v1h-1zM10,39h1v1h-1zM14,39h1v1h-1zM20,39h1v1h-1zM21,39h1v1h-1zM23,39h1v1h-1zM25,39h1v1h-1zM26,39h1v1h-1zM27,39h1v1h-1zM29,39h1v1h-1zM31,39h1v1h-1zM32,39h1v1h-1zM33,39h1v1h-1zM34,39h1v1h-1zM35,39h1v1h-1zM36,39h1v1h-1zM39,39h1v1h-1zM4,40h1v1h-1zM5,40h1v1h-1zM6,40h1v1h-1zM7,40h1v1h-1zM8,40h1v1h-1zM9,40h1v1h-1zM10,40h1v1h-1zM12,40h1v1h-1zM16,40h1v1h-1zM19,40h1v1h-1zM20,40h1v1h-1zM21,40h1v1h-1zM24,40h1v1h-1zM25,40h1v1h-1zM26,40h1v1h-1zM28,40h1v1h-1zM29,40h1v1h-1zM31,40h1v1h-1zM32,40h1v1h-1zM33,40h1v1h-1zM34,40h1v1h-1zM39,40h1v1h-1zM40,40h1v1h-1z" fill="#1D1D1F"/></svg>
+              <svg class="qr-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 45" shape-rendering="crispEdges" role="img" aria-label="QR code to install Meri Almari on Google Play"><rect width="45" height="45" fill="#FFFFFF"/><path d="M4,4h1v1h-1zM5,4h1v1h-1zM6,4h1v1h-1zM7,4h1v1h-1zM8,4h1v1h-1zM9,4h1v1h-1zM10,4h1v1h-1zM13,4h1v1h-1zM14,4h1v1h-1zM16,4h1v1h-1zM17,4h1v1h-1zM18,4h1v1h-1zM19,4h1v1h-1zM24,4h1v1h-1zM26,4h1v1h-1zM29,4h1v1h-1zM31,4h1v1h-1zM34,4h1v1h-1zM35,4h1v1h-1zM36,4h1v1h-1zM37,4h1v1h-1zM38,4h1v1h-1zM39,4h1v1h-1zM40,4h1v1h-1zM4,5h1v1h-1zM10,5h1v1h-1zM12,5h1v1h-1zM14,5h1v1h-1zM15,5h1v1h-1zM16,5h1v1h-1zM17,5h1v1h-1zM18,5h1v1h-1zM19,5h1v1h-1zM20,5h1v1h-1zM23,5h1v1h-1zM24,5h1v1h-1zM30,5h1v1h-1zM31,5h1v1h-1zM32,5h1v1h-1zM34,5h1v1h-1zM40,5h1v1h-1zM4,6h1v1h-1zM6,6h1v1h-1zM7,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM13,6h1v1h-1zM17,6h1v1h-1zM20,6h1v1h-1zM24,6h1v1h-1zM27,6h1v1h-1zM32,6h1v1h-1zM34,6h1v1h-1zM36,6h1v1h-1zM37,6h1v1h-1zM38,6h1v1h-1zM40,6h1v1h-1zM4,7h1v1h-1zM6,7h1v1h-1zM7,7h1v1h-1zM8,7h1v1h-1zM10,7h1v1h-1zM14,7h1v1h-1zM15,7h1v1h-1zM17,7h1v1h-1zM18,7h1v1h-1zM23,7h1v1h-1zM24,7h1v1h-1zM26,7h1v1h-1zM28,7h1v1h-1zM30,7h1v1h-1zM31,7h1v1h-1zM34,7h1v1h-1zM36,7h1v1h-1zM37,7h1v1h-1zM38,7h1v1h-1zM40,7h1v1h-1zM4,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM8,8h1v1h-1zM10,8h1v1h-1zM12,8h1v1h-1zM13,8h1v1h-1zM14,8h1v1h-1zM16,8h1v1h-1zM17,8h1v1h-1zM21,8h1v1h-1zM22,8h1v1h-1zM23,8h1v1h-1zM27,8h1v1h-1zM30,8h1v1h-1zM31,8h1v1h-1zM34,8h1v1h-1zM36,8h1v1h-1zM37,8h1v1h-1zM38,8h1v1h-1zM40,8h1v1h-1zM4,9h1v1h-1zM10,9h1v1h-1zM16,9h1v1h-1zM17,9h1v1h-1zM22,9h1v1h-1zM23,9h1v1h-1zM25,9h1v1h-1zM27,9h1v1h-1zM28,9h1v1h-1zM31,9h1v1h-1zM32,9h1v1h-1zM34,9h1v1h-1zM40,9h1v1h-1zM4,10h1v1h-1zM5,10h1v1h-1zM6,10h1v1h-1zM7,10h1v1h-1zM8,10h1v1h-1zM9,10h1v1h-1zM10,10h1v1h-1zM12,10h1v1h-1zM14,10h1v1h-1zM16,10h1v1h-1zM18,10h1v1h-1zM20,10h1v1h-1zM22,10h1v1h-1zM24,10h1v1h-1zM26,10h1v1h-1zM28,10h1v1h-1zM30,10h1v1h-1zM32,10h1v1h-1zM34,10h1v1h-1zM35,10h1v1h-1zM36,10h1v1h-1zM37,10h1v1h-1zM38,10h1v1h-1zM39,10h1v1h-1zM40,10h1v1h-1zM14,11h1v1h-1zM15,11h1v1h-1zM16,11h1v1h-1zM17,11h1v1h-1zM19,11h1v1h-1zM20,11h1v1h-1zM23,11h1v1h-1zM25,11h1v1h-1zM26,11h1v1h-1zM28,11h1v1h-1zM29,11h1v1h-1zM32,11h1v1h-1zM4,12h1v1h-1zM6,12h1v1h-1zM8,12h1v1h-1zM10,12h1v1h-1zM14,12h1v1h-1zM15,12h1v1h-1zM17,12h1v1h-1zM24,12h1v1h-1zM26,12h1v1h-1zM27,12h1v1h-1zM29,12h1v1h-1zM31,12h1v1h-1zM32,12h1v1h-1zM36,12h1v1h-1zM39,12h1v1h-1zM7,13h1v1h-1zM8,13h1v1h-1zM14,13h1v1h-1zM19,13h1v1h-1zM23,13h1v1h-1zM24,13h1v1h-1zM25,13h1v1h-1zM26,13h1v1h-1zM27,13h1v1h-1zM29,13h1v1h-1zM32,13h1v1h-1zM33,13h1v1h-1zM34,13h1v1h-1zM40,13h1v1h-1zM5,14h1v1h-1zM6,14h1v1h-1zM7,14h1v1h-1zM9,14h1v1h-1zM10,14h1v1h-1zM11,14h1v1h-1zM12,14h1v1h-1zM13,14h1v1h-1zM14,14h1v1h-1zM15,14h1v1h-1zM16,14h1v1h-1zM17,14h1v1h-1zM21,14h1v1h-1zM23,14h1v1h-1zM24,14h1v1h-1zM29,14h1v1h-1zM34,14h1v1h-1zM35,14h1v1h-1zM36,14h1v1h-1zM38,14h1v1h-1zM39,14h1v1h-1zM40,14h1v1h-1zM4,15h1v1h-1zM5,15h1v1h-1zM6,15h1v1h-1zM8,15h1v1h-1zM11,15h1v1h-1zM14,15h1v1h-1zM15,15h1v1h-1zM16,15h1v1h-1zM17,15h1v1h-1zM19,15h1v1h-1zM21,15h1v1h-1zM22,15h1v1h-1zM24,15h1v1h-1zM25,15h1v1h-1zM27,15h1v1h-1zM29,15h1v1h-1zM30,15h1v1h-1zM31,15h1v1h-1zM32,15h1v1h-1zM33,15h1v1h-1zM36,15h1v1h-1zM37,15h1v1h-1zM39,15h1v1h-1zM5,16h1v1h-1zM8,16h1v1h-1zM10,16h1v1h-1zM12,16h1v1h-1zM13,16h1v1h-1zM14,16h1v1h-1zM21,16h1v1h-1zM23,16h1v1h-1zM25,16h1v1h-1zM28,16h1v1h-1zM29,16h1v1h-1zM31,16h1v1h-1zM32,16h1v1h-1zM33,16h1v1h-1zM34,16h1v1h-1zM35,16h1v1h-1zM37,16h1v1h-1zM39,16h1v1h-1zM40,16h1v1h-1zM6,17h1v1h-1zM7,17h1v1h-1zM8,17h1v1h-1zM11,17h1v1h-1zM14,17h1v1h-1zM16,17h1v1h-1zM17,17h1v1h-1zM20,17h1v1h-1zM21,17h1v1h-1zM24,17h1v1h-1zM32,17h1v1h-1zM33,17h1v1h-1zM34,17h1v1h-1zM39,17h1v1h-1zM40,17h1v1h-1zM4,18h1v1h-1zM7,18h1v1h-1zM10,18h1v1h-1zM13,18h1v1h-1zM15,18h1v1h-1zM16,18h1v1h-1zM18,18h1v1h-1zM20,18h1v1h-1zM22,18h1v1h-1zM24,18h1v1h-1zM25,18h1v1h-1zM30,18h1v1h-1zM33,18h1v1h-1zM34,18h1v1h-1zM35,18h1v1h-1zM38,18h1v1h-1zM39,18h1v1h-1zM40,18h1v1h-1zM6,19h1v1h-1zM8,19h1v1h-1zM9,19h1v1h-1zM12,19h1v1h-1zM16,19h1v1h-1zM18,19h1v1h-1zM19,19h1v1h-1zM20,19h1v1h-1zM21,19h1v1h-1zM22,19h1v1h-1zM23,19h1v1h-1zM27,19h1v1h-1zM28,19h1v1h-1zM29,19h1v1h-1zM30,19h1v1h-1zM32,19h1v1h-1zM36,19h1v1h-1zM5,20h1v1h-1zM6,20h1v1h-1zM8,20h1v1h-1zM9,20h1v1h-1zM10,20h1v1h-1zM11,20h1v1h-1zM13,20h1v1h-1zM16,20h1v1h-1zM17,20h1v1h-1zM19,20h1v1h-1zM20,20h1v1h-1zM22,20h1v1h-1zM27,20h1v1h-1zM28,20h1v1h-1zM29,20h1v1h-1zM30,20h1v1h-1zM32,20h1v1h-1zM33,20h1v1h-1zM34,20h1v1h-1zM37,20h1v1h-1zM5,21h1v1h-1zM6,21h1v1h-1zM8,21h1v1h-1zM13,21h1v1h-1zM14,21h1v1h-1zM19,21h1v1h-1zM20,21h1v1h-1zM21,21h1v1h-1zM22,21h1v1h-1zM23,21h1v1h-1zM27,21h1v1h-1zM28,21h1v1h-1zM32,21h1v1h-1zM34,21h1v1h-1zM38,21h1v1h-1zM40,21h1v1h-1zM5,22h1v1h-1zM7,22h1v1h-1zM8,22h1v1h-1zM10,22h1v1h-1zM15,22h1v1h-1zM17,22h1v1h-1zM18,22h1v1h-1zM19,22h1v1h-1zM20,22h1v1h-1zM25,22h1v1h-1zM27,22h1v1h-1zM28,22h1v1h-1zM32,22h1v1h-1zM33,22h1v1h-1zM37,22h1v1h-1zM38,22h1v1h-1zM39,22h1v1h-1zM40,22h1v1h-1zM4,23h1v1h-1zM5,23h1v1h-1zM8,23h1v1h-1zM12,23h1v1h-1zM13,23h1v1h-1zM14,23h1v1h-1zM16,23h1v1h-1zM17,23h1v1h-1zM18,23h1v1h-1zM20,23h1v1h-1zM21,23h1v1h-1zM23,23h1v1h-1zM25,23h1v1h-1zM26,23h1v1h-1zM28,23h1v1h-1zM29,23h1v1h-1zM31,23h1v1h-1zM32,23h1v1h-1zM33,23h1v1h-1zM36,23h1v1h-1zM39,23h1v1h-1zM4,24h1v1h-1zM7,24h1v1h-1zM8,24h1v1h-1zM9,24h1v1h-1zM10,24h1v1h-1zM12,24h1v1h-1zM13,24h1v1h-1zM14,24h1v1h-1zM15,24h1v1h-1zM16,24h1v1h-1zM18,24h1v1h-1zM19,24h1v1h-1zM20,24h1v1h-1zM21,24h1v1h-1zM25,24h1v1h-1zM27,24h1v1h-1zM28,24h1v1h-1zM29,24h1v1h-1zM31,24h1v1h-1zM32,24h1v1h-1zM33,24h1v1h-1zM34,24h1v1h-1zM4,25h1v1h-1zM5,25h1v1h-1zM9,25h1v1h-1zM12,25h1v1h-1zM13,25h1v1h-1zM14,25h1v1h-1zM15,25h1v1h-1zM16,25h1v1h-1zM20,25h1v1h-1zM24,25h1v1h-1zM25,25h1v1h-1zM26,25h1v1h-1zM28,25h1v1h-1zM32,25h1v1h-1zM33,25h1v1h-1zM34,25h1v1h-1zM35,25h1v1h-1zM37,25h1v1h-1zM39,25h1v1h-1zM40,25h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM8,26h1v1h-1zM9,26h1v1h-1zM10,26h1v1h-1zM12,26h1v1h-1zM15,26h1v1h-1zM16,26h1v1h-1zM18,26h1v1h-1zM21,26h1v1h-1zM26,26h1v1h-1zM29,26h1v1h-1zM32,26h1v1h-1zM34,26h1v1h-1zM35,26h1v1h-1zM38,26h1v1h-1zM39,26h1v1h-1zM40,26h1v1h-1zM4,27h1v1h-1zM5,27h1v1h-1zM8,27h1v1h-1zM11,27h1v1h-1zM12,27h1v1h-1zM13,27h1v1h-1zM14,27h1v1h-1zM15,27h1v1h-1zM17,27h1v1h-1zM18,27h1v1h-1zM19,27h1v1h-1zM23,27h1v1h-1zM25,27h1v1h-1zM26,27h1v1h-1zM28,27h1v1h-1zM29,27h1v1h-1zM32,27h1v1h-1zM33,27h1v1h-1zM34,27h1v1h-1zM36,27h1v1h-1zM40,27h1v1h-1zM5,28h1v1h-1zM7,28h1v1h-1zM9,28h1v1h-1zM10,28h1v1h-1zM11,28h1v1h-1zM14,28h1v1h-1zM15,28h1v1h-1zM16,28h1v1h-1zM17,28h1v1h-1zM19,28h1v1h-1zM24,28h1v1h-1zM26,28h1v1h-1zM27,28h1v1h-1zM28,28h1v1h-1zM29,28h1v1h-1zM31,28h1v1h-1zM32,28h1v1h-1zM33,28h1v1h-1zM34,28h1v1h-1zM37,28h1v1h-1zM39,28h1v1h-1zM6,29h1v1h-1zM9,29h1v1h-1zM13,29h1v1h-1zM15,29h1v1h-1zM16,29h1v1h-1zM18,29h1v1h-1zM19,29h1v1h-1zM21,29h1v1h-1zM23,29h1v1h-1zM24,29h1v1h-1zM25,29h1v1h-1zM26,29h1v1h-1zM27,29h1v1h-1zM29,29h1v1h-1zM32,29h1v1h-1zM33,29h1v1h-1zM34,29h1v1h-1zM35,29h1v1h-1zM37,29h1v1h-1zM39,29h1v1h-1zM40,29h1v1h-1zM4,30h1v1h-1zM6,30h1v1h-1zM7,30h1v1h-1zM9,30h1v1h-1zM10,30h1v1h-1zM11,30h1v1h-1zM12,30h1v1h-1zM13,30h1v1h-1zM14,30h1v1h-1zM15,30h1v1h-1zM16,30h1v1h-1zM17,30h1v1h-1zM18,30h1v1h-1zM23,30h1v1h-1zM24,30h1v1h-1zM25,30h1v1h-1zM26,30h1v1h-1zM28,30h1v1h-1zM34,30h1v1h-1zM35,30h1v1h-1zM36,30h1v1h-1zM37,30h1v1h-1zM39,30h1v1h-1zM40,30h1v1h-1zM5,31h1v1h-1zM7,31h1v1h-1zM9,31h1v1h-1zM11,31h1v1h-1zM17,31h1v1h-1zM19,31h1v1h-1zM21,31h1v1h-1zM22,31h1v1h-1zM24,31h1v1h-1zM25,31h1v1h-1zM27,31h1v1h-1zM29,31h1v1h-1zM30,31h1v1h-1zM31,31h1v1h-1zM36,31h1v1h-1zM39,31h1v1h-1zM4,32h1v1h-1zM6,32h1v1h-1zM7,32h1v1h-1zM9,32h1v1h-1zM10,32h1v1h-1zM12,32h1v1h-1zM13,32h1v1h-1zM14,32h1v1h-1zM15,32h1v1h-1zM16,32h1v1h-1zM20,32h1v1h-1zM21,32h1v1h-1zM23,32h1v1h-1zM24,32h1v1h-1zM25,32h1v1h-1zM28,32h1v1h-1zM29,32h1v1h-1zM30,32h1v1h-1zM32,32h1v1h-1zM33,32h1v1h-1zM34,32h1v1h-1zM35,32h1v1h-1zM36,32h1v1h-1zM40,32h1v1h-1zM12,33h1v1h-1zM13,33h1v1h-1zM16,33h1v1h-1zM18,33h1v1h-1zM20,33h1v1h-1zM21,33h1v1h-1zM22,33h1v1h-1zM24,33h1v1h-1zM28,33h1v1h-1zM29,33h1v1h-1zM31,33h1v1h-1zM32,33h1v1h-1zM36,33h1v1h-1zM37,33h1v1h-1zM40,33h1v1h-1zM4,34h1v1h-1zM5,34h1v1h-1zM6,34h1v1h-1zM7,34h1v1h-1zM8,34h1v1h-1zM9,34h1v1h-1zM10,34h1v1h-1zM15,34h1v1h-1zM18,34h1v1h-1zM22,34h1v1h-1zM25,34h1v1h-1zM30,34h1v1h-1zM31,34h1v1h-1zM32,34h1v1h-1zM34,34h1v1h-1zM36,34h1v1h-1zM37,34h1v1h-1zM40,34h1v1h-1zM4,35h1v1h-1zM10,35h1v1h-1zM13,35h1v1h-1zM14,35h1v1h-1zM15,35h1v1h-1zM17,35h1v1h-1zM19,35h1v1h-1zM21,35h1v1h-1zM22,35h1v1h-1zM24,35h1v1h-1zM29,35h1v1h-1zM30,35h1v1h-1zM31,35h1v1h-1zM32,35h1v1h-1zM36,35h1v1h-1zM37,35h1v1h-1zM40,35h1v1h-1zM4,36h1v1h-1zM6,36h1v1h-1zM7,36h1v1h-1zM8,36h1v1h-1zM10,36h1v1h-1zM12,36h1v1h-1zM13,36h1v1h-1zM14,36h1v1h-1zM20,36h1v1h-1zM22,36h1v1h-1zM23,36h1v1h-1zM29,36h1v1h-1zM32,36h1v1h-1zM33,36h1v1h-1zM34,36h1v1h-1zM35,36h1v1h-1zM36,36h1v1h-1zM37,36h1v1h-1zM40,36h1v1h-1zM4,37h1v1h-1zM6,37h1v1h-1zM7,37h1v1h-1zM8,37h1v1h-1zM10,37h1v1h-1zM14,37h1v1h-1zM15,37h1v1h-1zM16,37h1v1h-1zM18,37h1v1h-1zM19,37h1v1h-1zM20,37h1v1h-1zM21,37h1v1h-1zM22,37h1v1h-1zM23,37h1v1h-1zM25,37h1v1h-1zM28,37h1v1h-1zM30,37h1v1h-1zM35,37h1v1h-1zM36,37h1v1h-1zM38,37h1v1h-1zM39,37h1v1h-1zM4,38h1v1h-1zM6,38h1v1h-1zM7,38h1v1h-1zM8,38h1v1h-1zM10,38h1v1h-1zM12,38h1v1h-1zM14,38h1v1h-1zM19,38h1v1h-1zM20,38h1v1h-1zM28,38h1v1h-1zM29,38h1v1h-1zM33,38h1v1h-1zM36,38h1v1h-1zM37,38h1v1h-1zM39,38h1v1h-1zM40,38h1v1h-1zM4,39h1v1h-1zM10,39h1v1h-1zM14,39h1v1h-1zM20,39h1v1h-1zM21,39h1v1h-1zM23,39h1v1h-1zM25,39h1v1h-1zM26,39h1v1h-1zM27,39h1v1h-1zM29,39h1v1h-1zM31,39h1v1h-1zM32,39h1v1h-1zM33,39h1v1h-1zM34,39h1v1h-1zM35,39h1v1h-1zM36,39h1v1h-1zM39,39h1v1h-1zM4,40h1v1h-1zM5,40h1v1h-1zM6,40h1v1h-1zM7,40h1v1h-1zM8,40h1v1h-1zM9,40h1v1h-1zM10,40h1v1h-1zM12,40h1v1h-1zM16,40h1v1h-1zM19,40h1v1h-1zM20,40h1v1h-1zM21,40h1v1h-1zM24,40h1v1h-1zM25,40h1v1h-1zM26,40h1v1h-1zM28,40h1v1h-1zM29,40h1v1h-1zM31,40h1v1h-1zM32,40h1v1h-1zM33,40h1v1h-1zM34,40h1v1h-1zM39,40h1v1h-1zM40,40h1v1h-1z" fill="#1C1917"/></svg>
             </a>
             <p class="qr-caption"><strong>Scan to install</strong><br/>Google Play</p>
           </div>
@@ -1318,11 +456,12 @@
 
   <footer class="container">
     <div class="footer-brand">
-      <img class="brand-icon" src="./assets/app-icon.png" alt="" width="22" height="22" style="width:22px;height:22px;border-radius:6px;" />
+      <img class="brand-icon" src="./assets/app-icon.png" alt="Meri Almari icon" width="22" height="22" style="width:22px;height:22px;border-radius:6px;" />
       <span>&copy; 2026 Biman Ghosh &middot; Meri Almari</span>
     </div>
     <div class="footer-links">
       <a href="./privacy_policy.html">Privacy Policy</a>
+      <a href="./sitemap.xml">Sitemap</a>
       <a href="mailto:biman7777@gmail.com">Support</a>
       <a href="https://play.google.com/store/apps/details?id=com.merialmari.app" target="_blank" rel="noopener noreferrer">Google Play</a>
     </div>
@@ -1330,20 +469,20 @@
 
   <script>
     (function () {
-      var btnCloset = document.getElementById("btnClosetMode");
-      var btnJodi = document.getElementById("btnJodiMode");
-      var panelCloset = document.getElementById("panelCloset");
-      var panelJodi = document.getElementById("panelJodi");
-
-      function setMode(isJodi) {
-        btnCloset.setAttribute("aria-pressed", String(!isJodi));
-        btnJodi.setAttribute("aria-pressed", String(isJodi));
-        panelCloset.hidden = isJodi;
-        panelJodi.hidden = !isJodi;
-      }
-
-      btnCloset.addEventListener("click", function () { setMode(false); });
-      btnJodi.addEventListener("click", function () { setMode(true); });
+      var tabs = [
+        { btn: document.getElementById("tabCloset"), panel: document.getElementById("panelCloset") },
+        { btn: document.getElementById("tabJodi"), panel: document.getElementById("panelJodi") },
+        { btn: document.getElementById("tabNoor"), panel: document.getElementById("panelNoor") }
+      ];
+      tabs.forEach(function (active, idx) {
+        active.btn.addEventListener("click", function () {
+          tabs.forEach(function (t, i) {
+            var isSel = i === idx;
+            t.btn.setAttribute("aria-selected", String(isSel));
+            t.panel.hidden = !isSel;
+          });
+        });
+      });
     })();
   </script>
 </body>

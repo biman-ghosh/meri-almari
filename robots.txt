@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://biman-ghosh.github.io/meri-almari/sitemap.xml
